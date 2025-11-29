@@ -1,0 +1,164 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36" version="26.2.14">
+  <diagram name="Page-1" id="WLTva5Vng3gqG8EkrXcV">
+    <mxGraphModel dx="8199" dy="-204" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-1" value=":DefaultHandler" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="-5965" y="931.63" width="100" height="540" as="geometry" />
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-2" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="NPbYM_-CMNO0Dyz6wzJ5-1">
+          <mxGeometry x="45" y="140" width="10" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-3" value=":SouthLocationHandler" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="-6105" y="931.63" width="130" height="560" as="geometry" />
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-4" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="NPbYM_-CMNO0Dyz6wzJ5-3">
+          <mxGeometry x="60" y="247.5" width="10" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-5" value=":HeavyParcelHandler" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="-6245" y="931.63" width="130" height="560" as="geometry" />
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-6" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="NPbYM_-CMNO0Dyz6wzJ5-5">
+          <mxGeometry x="60" y="360" width="10" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-7" value=":FragileParcelHandler" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="-6385" y="931.63" width="130" height="560" as="geometry" />
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-8" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="NPbYM_-CMNO0Dyz6wzJ5-7">
+          <mxGeometry x="60" y="470" width="10" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-9" value=":PriorityHandlerFactory" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="-6825" y="931.63" width="140" height="550" as="geometry" />
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-10" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="NPbYM_-CMNO0Dyz6wzJ5-9">
+          <mxGeometry x="65" y="110.25" width="10" height="449.75" as="geometry" />
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-11" value=":DispatchCentre" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="-6995" y="931.63" width="100" height="548.75" as="geometry" />
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-12" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="NPbYM_-CMNO0Dyz6wzJ5-11">
+          <mxGeometry x="45" y="40" width="10" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-13" value=":DroneDispatchPriorityHandlerType" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="-6605" y="929.13" width="200" height="562.5" as="geometry" />
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-14" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="NPbYM_-CMNO0Dyz6wzJ5-13">
+          <mxGeometry x="95" y="132.5" width="10" height="27.5" as="geometry" />
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-15" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="NPbYM_-CMNO0Dyz6wzJ5-13">
+          <mxGeometry x="95" y="237.5" width="10" height="32.5" as="geometry" />
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-16" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="NPbYM_-CMNO0Dyz6wzJ5-13">
+          <mxGeometry x="95" y="342.5" width="10" height="37.5" as="geometry" />
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-17" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="NPbYM_-CMNO0Dyz6wzJ5-13">
+          <mxGeometry x="95" y="442.5" width="10" height="47.5" as="geometry" />
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-18" value="createPriorityChain()" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;" edge="1" parent="1" source="NPbYM_-CMNO0Dyz6wzJ5-12" target="NPbYM_-CMNO0Dyz6wzJ5-10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-6880" y="1035.63" as="sourcePoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-19" value="return head of&amp;nbsp;&lt;div&gt;priority handler chain&lt;/div&gt;" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry x="0.0074" relative="1" as="geometry">
+            <mxPoint x="-6940" y="1460.8650000000002" as="targetPoint" />
+            <mxPoint x="-6760" y="1460.8650000000002" as="sourcePoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-20" value="createHandler(DEFAULT_PRIORITY)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" edge="1" parent="1" target="NPbYM_-CMNO0Dyz6wzJ5-14">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-6750" y="1066.3049999999998" as="sourcePoint" />
+            <mxPoint x="-6505.5" y="1066.3049999999998" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-21" value="createHandler(LOCATION_AT_SOUTH)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" edge="1" parent="1" target="NPbYM_-CMNO0Dyz6wzJ5-15">
+          <mxGeometry x="-0.0002" relative="1" as="geometry">
+            <mxPoint x="-6750" y="1169.8249999999998" as="sourcePoint" />
+            <mxPoint x="-6505.5" y="1169.8249999999998" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-22" value="createHandler(DELIVER_HEAVY_PARCEL)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" edge="1" parent="1" target="NPbYM_-CMNO0Dyz6wzJ5-16">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-6750" y="1276.6262499999993" as="sourcePoint" />
+            <mxPoint x="-6505.5" y="1276.6262499999998" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-23" value="createHandler(DELIVER_FRAGILE_PARCEL)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" edge="1" parent="1" target="NPbYM_-CMNO0Dyz6wzJ5-17">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-6750" y="1381.625" as="sourcePoint" />
+            <mxPoint x="-6505.5" y="1381.625" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-24" value="&amp;nbsp;new DefaultPriorityHandler()" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;dashed=1;dashPattern=8 8;" edge="1" parent="1" source="NPbYM_-CMNO0Dyz6wzJ5-14" target="NPbYM_-CMNO0Dyz6wzJ5-2">
+          <mxGeometry x="0.0017" relative="1" as="geometry">
+            <mxPoint x="-6505.611111111111" y="1081.0700000000002" as="sourcePoint" />
+            <mxPoint x="-5915.5" y="1081.0700000000002" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-25" value="&amp;nbsp;new LocationSouthPriorityHandler()" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;dashed=1;dashPattern=8 8;" edge="1" parent="1" source="NPbYM_-CMNO0Dyz6wzJ5-15" target="NPbYM_-CMNO0Dyz6wzJ5-4">
+          <mxGeometry x="0.0017" relative="1" as="geometry">
+            <mxPoint x="-6505.611111111111" y="1191.63" as="sourcePoint" />
+            <mxPoint x="-5915.5" y="1191.63" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-26" value="&amp;nbsp;new DeliverHeavyParcelPriorityHandler()" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;dashed=1;dashPattern=8 8;" edge="1" parent="1">
+          <mxGeometry x="0.0017" relative="1" as="geometry">
+            <mxPoint x="-6500" y="1301.63" as="sourcePoint" />
+            <mxPoint x="-6185" y="1301.63" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-27" value="&lt;span&gt;&amp;nbsp;new DeliverFragileParcelPriorityHandler()&lt;/span&gt;" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;dashed=1;dashPattern=8 8;" edge="1" parent="1">
+          <mxGeometry x="-0.6693" relative="1" as="geometry">
+            <mxPoint x="-6500" y="1409.63" as="sourcePoint" />
+            <mxPoint x="-6325" y="1409.63" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-28" value="setNextHandler(Null)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" edge="1" parent="1" target="NPbYM_-CMNO0Dyz6wzJ5-2">
+          <mxGeometry x="-0.0002" relative="1" as="geometry">
+            <mxPoint x="-6750" y="1121.6350000000002" as="sourcePoint" />
+            <mxPoint x="-5915.5" y="1121.6350000000002" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-29" value="setNextHandler(DefaultPriorityHandler)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" edge="1" parent="1" target="NPbYM_-CMNO0Dyz6wzJ5-4">
+          <mxGeometry x="-0.0002" relative="1" as="geometry">
+            <mxPoint x="-6750" y="1231.6350000000002" as="sourcePoint" />
+            <mxPoint x="-6040.5" y="1231.6350000000002" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-30" value="setNextHandler(LocationSouthPriorityHandler)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" edge="1" parent="1" target="NPbYM_-CMNO0Dyz6wzJ5-6">
+          <mxGeometry x="-0.0002" relative="1" as="geometry">
+            <mxPoint x="-6745" y="1339.125" as="sourcePoint" />
+            <mxPoint x="-6035.5" y="1339.125" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-31" value="setNextHandler(DeliverHeavyParcelPriorityHandler)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" edge="1" parent="1" target="NPbYM_-CMNO0Dyz6wzJ5-8">
+          <mxGeometry x="-0.0002" relative="1" as="geometry">
+            <mxPoint x="-6750" y="1441.63" as="sourcePoint" />
+            <mxPoint x="-6320.5" y="1441.63" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-32" value="Note: createPriorityChainFromStrings can directly from the configuration file or other modules to create chain of responsibility, it will automatically turn a String into an enumerated list" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-6935" y="1046.63" width="170" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="NPbYM_-CMNO0Dyz6wzJ5-33" value="note: As the code may have more details, only the simplified part of the sequence diagram is shown here to assist in understanding" style="text;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="-6765" y="1491.63" width="890" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

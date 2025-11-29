@@ -1,0 +1,105 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36" version="26.2.14">
+  <diagram name="Page-1" id="ZuqdL_jVQBI_BXRxAM27">
+    <mxGraphModel dx="5662" dy="306" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="MF8kELpWD18x4SLvvSFw-1" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=30;height=15;" vertex="1" parent="1">
+          <mxGeometry x="-3160.47" y="1157.5" width="470" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-2" value=":DispatchCentre" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="-3220" y="1087.5" width="100" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-3" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="MF8kELpWD18x4SLvvSFw-2">
+          <mxGeometry x="45" y="50" width="10" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-4" value=":CompositePriorityStrategy" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="-3070" y="1087.5" width="150" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-5" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="MF8kELpWD18x4SLvvSFw-4">
+          <mxGeometry x="70" y="60" width="10" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-6" value=":StrategyA" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="-2890" y="1087.5" width="90" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-7" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="MF8kELpWD18x4SLvvSFw-6">
+          <mxGeometry x="40" y="84" width="10" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-8" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="MF8kELpWD18x4SLvvSFw-6">
+          <mxGeometry x="40" y="154" width="10" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-9" value="determinePriority(Context)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;" edge="1" parent="MF8kELpWD18x4SLvvSFw-6" target="MF8kELpWD18x4SLvvSFw-8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-100" y="159" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-10" value="null / or false" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;" edge="1" parent="MF8kELpWD18x4SLvvSFw-6" source="MF8kELpWD18x4SLvvSFw-8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-100" y="185" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-11" value=":StrategyB" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="-2780" y="1087.5" width="90" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-12" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="MF8kELpWD18x4SLvvSFw-11">
+          <mxGeometry x="40" y="204" width="10" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-13" value="determinePriority(Context)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;" edge="1" parent="1" source="MF8kELpWD18x4SLvvSFw-3" target="MF8kELpWD18x4SLvvSFw-5">
+          <mxGeometry x="0.0013" relative="1" as="geometry">
+            <mxPoint x="-3160" y="1152.5" as="sourcePoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-14" value="" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;" edge="1" parent="1" source="MF8kELpWD18x4SLvvSFw-5" target="MF8kELpWD18x4SLvvSFw-3">
+          <mxGeometry x="0.0016" relative="1" as="geometry">
+            <mxPoint x="-3160" y="1362.5" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-15" value="return final priority num in {x, y}&amp;nbsp;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="MF8kELpWD18x4SLvvSFw-14">
+          <mxGeometry x="0.0633" y="1" relative="1" as="geometry">
+            <mxPoint x="8" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-16" value="[StrategyA&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;can handle]&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="-3140" y="1152.5" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-17" value="determinePriority(Context)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;" edge="1" parent="1" source="MF8kELpWD18x4SLvvSFw-5" target="MF8kELpWD18x4SLvvSFw-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-2920" y="1176.5" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-18" value="priority num x" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;" edge="1" parent="1" source="MF8kELpWD18x4SLvvSFw-7" target="MF8kELpWD18x4SLvvSFw-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-2920" y="1246.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-19" value="" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=0.003;exitY=0.458;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.002;entryY=0.396;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="MF8kELpWD18x4SLvvSFw-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-3160.49" y="1227.5" as="sourcePoint" />
+            <mxPoint x="-2669.999999999999" y="1228.1" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-20" value="[StrategyA&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;can not handle]&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="-3160" y="1227.5" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-21" value="determinePriority(Context)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;" edge="1" parent="1" source="MF8kELpWD18x4SLvvSFw-5" target="MF8kELpWD18x4SLvvSFw-12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-2880" y="1296.5" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-22" value="priority num y" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;" edge="1" parent="1" source="MF8kELpWD18x4SLvvSFw-12" target="MF8kELpWD18x4SLvvSFw-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-2880" y="1322.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-23" value="&lt;div&gt;Note: This is part of a simplified sequence diagram&lt;/div&gt;&lt;div&gt;In fact, Strategy can be expanded to more and supports dynamic changes in priority&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-3160.4699999999993" y="1377.5" width="470.47" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MF8kELpWD18x4SLvvSFw-24" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;&quot;Context&quot; here means the parameter that provides the context information for solving the problem&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-2979.0600000000004" y="1337.5" width="269.53" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

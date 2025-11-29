@@ -1,0 +1,107 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36" version="26.2.14">
+  <diagram name="Page-1" id="bV7KxlXyIeS8n-JlUJpv">
+    <mxGraphModel dx="5861" dy="-204" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="KvnROjJkG-_MQj1a3a36-1" value="loop" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=40;height=15;" vertex="1" parent="1">
+          <mxGeometry x="-4290" y="1212.5" width="640" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="KvnROjJkG-_MQj1a3a36-2" value=":DispatchCentre" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="-4600" y="1015" width="100" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="KvnROjJkG-_MQj1a3a36-3" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="KvnROjJkG-_MQj1a3a36-2">
+          <mxGeometry x="45" y="45" width="10" height="395" as="geometry" />
+        </mxCell>
+        <mxCell id="KvnROjJkG-_MQj1a3a36-4" value="[loop for each Location in requests(in order)]" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="-4190" y="1207.5" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="KvnROjJkG-_MQj1a3a36-5" value=":DroneLocationAccessRequest" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="-4004.55" y="1007.5" width="170" height="410" as="geometry" />
+        </mxCell>
+        <mxCell id="KvnROjJkG-_MQj1a3a36-6" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="KvnROjJkG-_MQj1a3a36-5">
+          <mxGeometry x="80.45" y="139" width="10" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="KvnROjJkG-_MQj1a3a36-7" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="KvnROjJkG-_MQj1a3a36-5">
+          <mxGeometry x="80" y="290" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="KvnROjJkG-_MQj1a3a36-8" value="service.grantDroneAccessLocation(context)" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" edge="1" parent="KvnROjJkG-_MQj1a3a36-5" source="KvnROjJkG-_MQj1a3a36-7" target="KvnROjJkG-_MQj1a3a36-7">
+          <mxGeometry x="-0.9346" y="10" relative="1" as="geometry">
+            <mxPoint x="94.55000000000018" y="310.045714285714" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="144.55000000000018" y="310" />
+              <mxPoint x="144.55000000000018" y="340" />
+            </Array>
+            <mxPoint x="94.55000000000018" y="340.045714285714" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KvnROjJkG-_MQj1a3a36-9" value=":Drone" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="-3720" y="1007.5" width="100" height="410" as="geometry" />
+        </mxCell>
+        <mxCell id="KvnROjJkG-_MQj1a3a36-10" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="KvnROjJkG-_MQj1a3a36-9">
+          <mxGeometry x="45" y="360" width="10" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="KvnROjJkG-_MQj1a3a36-11" value=":PriorityLocationRequestBatchExecutor" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="-4322" y="1015" width="212" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="KvnROjJkG-_MQj1a3a36-12" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="KvnROjJkG-_MQj1a3a36-11">
+          <mxGeometry x="100" y="62.5" width="12" height="377.5" as="geometry" />
+        </mxCell>
+        <mxCell id="KvnROjJkG-_MQj1a3a36-13" value="findHighestPriorityRequest(requestLocation)" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" edge="1" parent="KvnROjJkG-_MQj1a3a36-11">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="112" y="226.24571428571403" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="162" y="226.26" />
+              <mxPoint x="162" y="256.26" />
+            </Array>
+            <mxPoint x="112" y="256.24571428571403" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KvnROjJkG-_MQj1a3a36-14" value="registerLocationRequestCommand(drone, location, priority)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;" edge="1" parent="1" source="KvnROjJkG-_MQj1a3a36-3" target="KvnROjJkG-_MQj1a3a36-12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-4290" y="1136.5" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KvnROjJkG-_MQj1a3a36-15" value="&amp;nbsp;new DroneLocationAccessRequest(context, priority)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;dashed=1;dashPattern=8 8;" edge="1" parent="1" source="KvnROjJkG-_MQj1a3a36-12" target="KvnROjJkG-_MQj1a3a36-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-4059.55" y="1166.5" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KvnROjJkG-_MQj1a3a36-16" value="requestBatchSpecifyOrderExecute(requests)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" edge="1" parent="1" source="KvnROjJkG-_MQj1a3a36-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-4550" y="1196.955" as="sourcePoint" />
+            <mxPoint x="-4222" y="1196.955" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KvnROjJkG-_MQj1a3a36-17" value="execute()" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" edge="1" parent="1" source="KvnROjJkG-_MQj1a3a36-12" target="KvnROjJkG-_MQj1a3a36-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-4503" y="1507.5" as="sourcePoint" />
+            <mxPoint x="-4180" y="1507.955" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KvnROjJkG-_MQj1a3a36-18" value="grantAccess(location)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" edge="1" parent="1" source="KvnROjJkG-_MQj1a3a36-7" target="KvnROjJkG-_MQj1a3a36-10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-4200" y="1312.5" as="sourcePoint" />
+            <mxPoint x="-3915" y="1312.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KvnROjJkG-_MQj1a3a36-19" value="clearRequests()" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" edge="1" parent="1" target="KvnROjJkG-_MQj1a3a36-12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-4545" y="1417.5" as="sourcePoint" />
+            <mxPoint x="-4222" y="1417.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KvnROjJkG-_MQj1a3a36-20" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&quot;&lt;/span&gt;server &lt;span style=&quot;font-weight: normal;&quot;&gt;encapsulates the methods of Drone&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;for&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-weight: 400; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;decoupling&lt;/span&gt;&lt;span style=&quot;font-weight: normal; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&quot;&lt;/span&gt;&lt;/div&gt;" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-3820" y="1267.5" width="64.55" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="KvnROjJkG-_MQj1a3a36-21" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&quot;&lt;/span&gt;&lt;span style=&quot;&quot;&gt;context &lt;/span&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;is used for decoupling and&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;provides the context of Drone and location&lt;/span&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;&quot;&lt;/span&gt;&lt;/div&gt;" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-4110" y="1104.5" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="KvnROjJkG-_MQj1a3a36-22" value="Please note: This is a part of the simplified design sequence diagram, merely to enable readers to understand what improvements have been made through the limited paragraph content" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-4210" y="1425" width="537.5" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
